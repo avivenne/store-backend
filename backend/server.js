@@ -6,6 +6,14 @@ const multer = require('multer');
 const bodyParser = require('body-parser');
 
 const app = express();
+// قم بتغيير الرابط التالي إلى رابط موقعك على GitHub Pages
+const corsOptions = {
+    origin: 'https://avivenne.github.io',
+    optionsSuccessStatus: 200 
+};
+
+app.use(cors(corsOptions));
+app.use(express.json());
 const port = 3000;
 
 // Middleware

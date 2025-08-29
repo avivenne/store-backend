@@ -6,11 +6,20 @@ backend/node_modules/
 frontend/dist/
 frontend/.vite/
 frontend/build/
+/*
+!/index.html
+!/assets/
 
 # Ignore backend secrets and logs
 backend/.env
 backend/*.log
 backend/npm-debug.log
+
+# Folders to ignore
+node_modules/
+frontend/dist/
+.env
+
 
 # Operating system files
 .DS_Store
